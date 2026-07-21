@@ -1,0 +1,6 @@
+{
+  "name": "WebPen HTML Viewer & Annotator",
+  "description": "A premium HTML viewer and overlay presentation drawing tool with smooth Bezier strokes, temporary disappearing ink, page scrolling synchronization, and a glassy floating toolbar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
